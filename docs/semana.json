@@ -53,7 +53,7 @@
     "Woodcutting": 73432
    },
    "xp": {
-    "Agility": 99768,
+    "Agility": 99868,
     "Artisan": 119551,
     "Attack": 1659,
     "Construction": 14991,
@@ -62,13 +62,17 @@
     "Fishing": 56828,
     "Magic": 18112,
     "Mining": 219023,
-    "Ranged": 823886,
+    "Ranged": 823897,
     "Runecrafting": 97901,
-    "Woodcutting": 73432
+    "Woodcutting": 73433
    },
-   "data": "2026-11-17 13:34:16",
-   "seg": 0,
-   "seg_skill": {}
+   "data": "2026-11-28 23:43:54",
+   "seg": 1094,
+   "seg_skill": {
+    "Agility": 1094,
+    "Ranged": 1094,
+    "Woodcutting": 1094
+   }
   },
   "9B81068F4B6ECE6ADDF88488429BFFB0": {
    "nome": "Muambeiro",
@@ -631,22 +635,29 @@
     "Woodcutting": 227
    },
    "xp": {
-    "Agility": 3545,
-    "Artisan": 9115,
+    "Agility": 4385,
+    "Artisan": 12890,
     "Attack": 1032,
-    "Construction": 154,
+    "Construction": 246,
     "Cooking": 38,
     "Farming": 1433,
     "Fishing": 0,
     "Magic": 750,
-    "Mining": 2137,
-    "Ranged": 9832,
+    "Mining": 2604,
+    "Ranged": 11362,
     "Runecrafting": 120,
-    "Woodcutting": 227
+    "Woodcutting": 415
    },
-   "data": "2026-10-18 18:21:53",
-   "seg": 0,
-   "seg_skill": {}
+   "data": "2026-11-28 23:37:39",
+   "seg": 719,
+   "seg_skill": {
+    "Agility": 719,
+    "Artisan": 719,
+    "Construction": 719,
+    "Mining": 719,
+    "Ranged": 719,
+    "Woodcutting": 719
+   }
   },
   "E29493604B9E1E80C6C8EBA0412AF9D6": {
    "nome": "Legolas Nordeste",
@@ -835,22 +846,27 @@
     "Woodcutting": 4
    },
    "xp": {
-    "Agility": 368,
+    "Agility": 393,
     "Artisan": 14896,
     "Attack": 0,
     "Construction": 139,
-    "Cooking": 415,
+    "Cooking": 426,
     "Farming": 59,
-    "Fishing": 5290,
+    "Fishing": 5375,
     "Magic": 0,
     "Mining": 0,
     "Ranged": 0,
     "Runecrafting": 60,
-    "Woodcutting": 4
+    "Woodcutting": 6
    },
-   "data": "2026-11-28 23:25:40",
-   "seg": 0,
-   "seg_skill": {}
+   "data": "2026-11-28 23:35:32",
+   "seg": 592,
+   "seg_skill": {
+    "Agility": 592,
+    "Cooking": 592,
+    "Fishing": 592,
+    "Woodcutting": 592
+   }
   },
   "F099DDD7472621641F3F45ACB6B20B75": {
    "nome": "tester",
@@ -921,6 +937,6 @@
    "seg_skill": {}
   }
  },
- "ref": "2026-11-28T23:25:40Z",
- "atualizado": "2026-11-28T23:30:26Z"
+ "ref": "2026-11-28T23:43:54Z",
+ "atualizado": "2026-11-28T23:45:21Z"
 }

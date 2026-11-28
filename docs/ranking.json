@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T23:25:40Z",
+ "atualizado": "2026-11-28T23:43:54Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -86,14 +86,14 @@
   {
    "guid": "97AA4FCF49572AAE63CFC3A861823B8E",
    "nome": "Malvar",
-   "data": "2026-11-17 13:34:16",
+   "data": "2026-11-28 23:43:54",
    "total_nivel": 706,
-   "total_xp": 1802912,
+   "total_xp": 1803024,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
      "nome": "Agility",
-     "xp": 99768,
+     "xp": 99868,
      "nivel": 62
     },
     {
@@ -147,7 +147,7 @@
     {
      "id": "heq7u88Q2UuLXFqLGTVwQw",
      "nome": "Ranged",
-     "xp": 823886,
+     "xp": 823897,
      "nivel": 98
     },
     {
@@ -159,7 +159,7 @@
     {
      "id": "4zYUGF5u_0KbMLkWJmmBbQ",
      "nome": "Woodcutting",
-     "xp": 73432,
+     "xp": 73433,
      "nivel": 57
     }
    ]
@@ -1463,21 +1463,21 @@
   {
    "guid": "136B6B754E1498BB9627A58435BC58AF",
    "nome": "Malvar_Legolas",
-   "data": "2026-10-18 18:21:53",
-   "total_nivel": 180,
-   "total_xp": 28383,
+   "data": "2026-11-28 23:37:39",
+   "total_nivel": 194,
+   "total_xp": 35275,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
      "nome": "Agility",
-     "xp": 3545,
-     "nivel": 26
+     "xp": 4385,
+     "nivel": 28
     },
     {
      "id": "Wf3i7Ha-B06DH719j1vtBw",
      "nome": "Artisan",
-     "xp": 9115,
-     "nivel": 35
+     "xp": 12890,
+     "nivel": 38
     },
     {
      "id": "4pefO9k1lUqfA6mvHNi1SA",
@@ -1488,8 +1488,8 @@
     {
      "id": "waK-8EyQFQ2xEjCGYmuTRQ",
      "nome": "Construction",
-     "xp": 154,
-     "nivel": 4
+     "xp": 246,
+     "nivel": 6
     },
     {
      "id": "Tn7t6DQyX0-Q0cM5K7B90A",
@@ -1518,14 +1518,14 @@
     {
      "id": "jqX0Gh6QI0GFFPCDFK_CJQ",
      "nome": "Mining",
-     "xp": 2137,
-     "nivel": 21
+     "xp": 2604,
+     "nivel": 23
     },
     {
      "id": "heq7u88Q2UuLXFqLGTVwQw",
      "nome": "Ranged",
-     "xp": 9832,
-     "nivel": 35
+     "xp": 11362,
+     "nivel": 37
     },
     {
      "id": "NOqC-z-2ckqi0El22qMFlw",
@@ -1536,8 +1536,8 @@
     {
      "id": "4zYUGF5u_0KbMLkWJmmBbQ",
      "nome": "Woodcutting",
-     "xp": 227,
-     "nivel": 6
+     "xp": 415,
+     "nivel": 9
     }
    ]
   },
@@ -1866,6 +1866,87 @@
    ]
   },
   {
+   "guid": "531543634D6426772ACBFC801AD61AAF",
+   "nome": "Pescador_Parrudo",
+   "data": "2026-11-28 23:35:32",
+   "total_nivel": 100,
+   "total_xp": 21354,
+   "skills": [
+    {
+     "id": "pJggvotwOkuoc98igUn7xA",
+     "nome": "Agility",
+     "xp": 393,
+     "nivel": 9
+    },
+    {
+     "id": "Wf3i7Ha-B06DH719j1vtBw",
+     "nome": "Artisan",
+     "xp": 14896,
+     "nivel": 39
+    },
+    {
+     "id": "4pefO9k1lUqfA6mvHNi1SA",
+     "nome": "Attack",
+     "xp": 0,
+     "nivel": 1
+    },
+    {
+     "id": "waK-8EyQFQ2xEjCGYmuTRQ",
+     "nome": "Construction",
+     "xp": 139,
+     "nivel": 4
+    },
+    {
+     "id": "Tn7t6DQyX0-Q0cM5K7B90A",
+     "nome": "Cooking",
+     "xp": 426,
+     "nivel": 9
+    },
+    {
+     "id": "PyUi-0LU_riFY46AnnFiWg",
+     "nome": "Farming",
+     "xp": 59,
+     "nivel": 2
+    },
+    {
+     "id": "vwY5IkQJJDwb2PKEfoc8MQ",
+     "nome": "Fishing",
+     "xp": 5375,
+     "nivel": 30
+    },
+    {
+     "id": "0hreSMRVXUihq9qjDO2CFA",
+     "nome": "Magic",
+     "xp": 0,
+     "nivel": 1
+    },
+    {
+     "id": "jqX0Gh6QI0GFFPCDFK_CJQ",
+     "nome": "Mining",
+     "xp": 0,
+     "nivel": 1
+    },
+    {
+     "id": "heq7u88Q2UuLXFqLGTVwQw",
+     "nome": "Ranged",
+     "xp": 0,
+     "nivel": 1
+    },
+    {
+     "id": "NOqC-z-2ckqi0El22qMFlw",
+     "nome": "Runecrafting",
+     "xp": 60,
+     "nivel": 2
+    },
+    {
+     "id": "4zYUGF5u_0KbMLkWJmmBbQ",
+     "nome": "Woodcutting",
+     "xp": 6,
+     "nivel": 1
+    }
+   ]
+  },
+  {
    "guid": "CFA673467EA84231A07D5BF7BD4C6E56",
    "nome": "Leprechely Slave",
    "data": "2026-10-17 20:15:06",
@@ -1942,87 +2023,6 @@
      "id": "4zYUGF5u_0KbMLkWJmmBbQ",
      "nome": "Woodcutting",
      "xp": 0,
-     "nivel": 1
-    }
-   ]
-  },
-  {
-   "guid": "531543634D6426772ACBFC801AD61AAF",
-   "nome": "Pescador_Parrudo",
-   "data": "2026-11-28 23:25:40",
-   "total_nivel": 98,
-   "total_xp": 21231,
-   "skills": [
-    {
-     "id": "pJggvotwOkuoc98igUn7xA",
-     "nome": "Agility",
-     "xp": 368,
-     "nivel": 8
-    },
-    {
-     "id": "Wf3i7Ha-B06DH719j1vtBw",
-     "nome": "Artisan",
-     "xp": 14896,
-     "nivel": 39
-    },
-    {
-     "id": "4pefO9k1lUqfA6mvHNi1SA",
-     "nome": "Attack",
-     "xp": 0,
-     "nivel": 1
-    },
-    {
-     "id": "waK-8EyQFQ2xEjCGYmuTRQ",
-     "nome": "Construction",
-     "xp": 139,
-     "nivel": 4
-    },
-    {
-     "id": "Tn7t6DQyX0-Q0cM5K7B90A",
-     "nome": "Cooking",
-     "xp": 415,
-     "nivel": 9
-    },
-    {
-     "id": "PyUi-0LU_riFY46AnnFiWg",
-     "nome": "Farming",
-     "xp": 59,
-     "nivel": 2
-    },
-    {
-     "id": "vwY5IkQJJDwb2PKEfoc8MQ",
-     "nome": "Fishing",
-     "xp": 5290,
-     "nivel": 29
-    },
-    {
-     "id": "0hreSMRVXUihq9qjDO2CFA",
-     "nome": "Magic",
-     "xp": 0,
-     "nivel": 1
-    },
-    {
-     "id": "jqX0Gh6QI0GFFPCDFK_CJQ",
-     "nome": "Mining",
-     "xp": 0,
-     "nivel": 1
-    },
-    {
-     "id": "heq7u88Q2UuLXFqLGTVwQw",
-     "nome": "Ranged",
-     "xp": 0,
-     "nivel": 1
-    },
-    {
-     "id": "NOqC-z-2ckqi0El22qMFlw",
-     "nome": "Runecrafting",
-     "xp": 60,
-     "nivel": 2
-    },
-    {
-     "id": "4zYUGF5u_0KbMLkWJmmBbQ",
-     "nome": "Woodcutting",
-     "xp": 4,
      "nivel": 1
     }
    ]
