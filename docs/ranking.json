@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T01:44:37Z",
+ "atualizado": "2026-11-29T01:59:37Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -86,14 +86,14 @@
   {
    "guid": "97AA4FCF49572AAE63CFC3A861823B8E",
    "nome": "Malvar",
-   "data": "2026-11-29 01:44:37",
+   "data": "2026-11-29 01:59:37",
    "total_nivel": 706,
-   "total_xp": 1803198,
+   "total_xp": 1807840,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
      "nome": "Agility",
-     "xp": 99968,
+     "xp": 100078,
      "nivel": 62
     },
     {
@@ -117,7 +117,7 @@
     {
      "id": "Tn7t6DQyX0-Q0cM5K7B90A",
      "nome": "Cooking",
-     "xp": 234142,
+     "xp": 238674,
      "nivel": 81
     },
     {
