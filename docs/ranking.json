@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T01:39:37Z",
+ "atualizado": "2026-11-29T01:44:37Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -86,7 +86,7 @@
   {
    "guid": "97AA4FCF49572AAE63CFC3A861823B8E",
    "nome": "Malvar",
-   "data": "2026-11-29 01:39:37",
+   "data": "2026-11-29 01:44:37",
    "total_nivel": 706,
    "total_xp": 1803198,
    "skills": [
