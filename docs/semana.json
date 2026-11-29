@@ -852,19 +852,19 @@
     "Construction": 139,
     "Cooking": 426,
     "Farming": 59,
-    "Fishing": 5375,
+    "Fishing": 7038,
     "Magic": 0,
     "Mining": 0,
     "Ranged": 0,
     "Runecrafting": 60,
     "Woodcutting": 6
    },
-   "data": "2026-11-28 23:35:32",
-   "seg": 592,
+   "data": "2026-11-29 01:24:49",
+   "seg": 1413,
    "seg_skill": {
     "Agility": 592,
     "Cooking": 592,
-    "Fishing": 592,
+    "Fishing": 1413,
     "Woodcutting": 592
    }
   },
@@ -937,6 +937,6 @@
    "seg_skill": {}
   }
  },
- "ref": "2026-11-29T01:11:08Z",
- "atualizado": "2026-11-29T01:15:23Z"
+ "ref": "2026-11-29T01:24:49Z",
+ "atualizado": "2026-11-29T01:30:24Z"
 }
