@@ -1,6 +1,6 @@
 {
- "inicio": "2026-11-23T03:00:00Z",
- "fim": "2026-11-30T03:00:00Z",
+ "inicio": "2026-11-30T03:00:00Z",
+ "fim": "2026-12-07T03:00:00Z",
  "jogadores": {
   "310C59C7425D648E42B6F783690445A3": {
    "nome": "HimuraS4",
@@ -39,18 +39,18 @@
   "97AA4FCF49572AAE63CFC3A861823B8E": {
    "nome": "Malvar",
    "base": {
-    "Agility": 99768,
-    "Artisan": 119551,
+    "Agility": 100078,
+    "Artisan": 119561,
     "Attack": 1659,
-    "Construction": 14991,
-    "Cooking": 234142,
+    "Construction": 15003,
+    "Cooking": 238674,
     "Farming": 43619,
     "Fishing": 56828,
     "Magic": 18112,
-    "Mining": 219023,
-    "Ranged": 823886,
-    "Runecrafting": 97901,
-    "Woodcutting": 73432
+    "Mining": 219054,
+    "Ranged": 823897,
+    "Runecrafting": 97921,
+    "Woodcutting": 73434
    },
    "xp": {
     "Agility": 100078,
@@ -67,17 +67,8 @@
     "Woodcutting": 73434
    },
    "data": "2026-11-29 02:11:01",
-   "seg": 2882,
-   "seg_skill": {
-    "Agility": 2882,
-    "Ranged": 1094,
-    "Woodcutting": 1982,
-    "Artisan": 888,
-    "Construction": 888,
-    "Mining": 888,
-    "Runecrafting": 888,
-    "Cooking": 900
-   }
+   "seg": 0,
+   "seg_skill": {}
   },
   "9B81068F4B6ECE6ADDF88488429BFFB0": {
    "nome": "Muambeiro",
@@ -626,18 +617,18 @@
   "136B6B754E1498BB9627A58435BC58AF": {
    "nome": "Malvar_Legolas",
    "base": {
-    "Agility": 3545,
-    "Artisan": 9115,
+    "Agility": 4385,
+    "Artisan": 12890,
     "Attack": 1032,
-    "Construction": 154,
+    "Construction": 246,
     "Cooking": 38,
     "Farming": 1433,
     "Fishing": 0,
     "Magic": 750,
-    "Mining": 2137,
-    "Ranged": 9832,
+    "Mining": 2604,
+    "Ranged": 11362,
     "Runecrafting": 120,
-    "Woodcutting": 227
+    "Woodcutting": 415
    },
    "xp": {
     "Agility": 4385,
@@ -654,15 +645,8 @@
     "Woodcutting": 415
    },
    "data": "2026-11-28 23:37:39",
-   "seg": 719,
-   "seg_skill": {
-    "Agility": 719,
-    "Artisan": 719,
-    "Construction": 719,
-    "Mining": 719,
-    "Ranged": 719,
-    "Woodcutting": 719
-   }
+   "seg": 0,
+   "seg_skill": {}
   },
   "E29493604B9E1E80C6C8EBA0412AF9D6": {
    "nome": "Legolas Nordeste",
@@ -800,6 +784,40 @@
    "seg": 0,
    "seg_skill": {}
   },
+  "531543634D6426772ACBFC801AD61AAF": {
+   "nome": "Pescador_Parrudo",
+   "base": {
+    "Agility": 393,
+    "Artisan": 14896,
+    "Attack": 0,
+    "Construction": 139,
+    "Cooking": 426,
+    "Farming": 59,
+    "Fishing": 7038,
+    "Magic": 0,
+    "Mining": 0,
+    "Ranged": 0,
+    "Runecrafting": 60,
+    "Woodcutting": 6
+   },
+   "xp": {
+    "Agility": 393,
+    "Artisan": 14896,
+    "Attack": 0,
+    "Construction": 139,
+    "Cooking": 426,
+    "Farming": 59,
+    "Fishing": 7038,
+    "Magic": 0,
+    "Mining": 0,
+    "Ranged": 0,
+    "Runecrafting": 60,
+    "Woodcutting": 6
+   },
+   "data": "2026-11-29 01:24:49",
+   "seg": 0,
+   "seg_skill": {}
+  },
   "CFA673467EA84231A07D5BF7BD4C6E56": {
    "nome": "Leprechely Slave",
    "base": {
@@ -833,45 +851,6 @@
    "data": "2026-10-17 20:15:06",
    "seg": 0,
    "seg_skill": {}
-  },
-  "531543634D6426772ACBFC801AD61AAF": {
-   "nome": "Pescador_Parrudo",
-   "base": {
-    "Agility": 368,
-    "Artisan": 14896,
-    "Attack": 0,
-    "Construction": 139,
-    "Cooking": 415,
-    "Farming": 59,
-    "Fishing": 5290,
-    "Magic": 0,
-    "Mining": 0,
-    "Ranged": 0,
-    "Runecrafting": 60,
-    "Woodcutting": 4
-   },
-   "xp": {
-    "Agility": 393,
-    "Artisan": 14896,
-    "Attack": 0,
-    "Construction": 139,
-    "Cooking": 426,
-    "Farming": 59,
-    "Fishing": 7038,
-    "Magic": 0,
-    "Mining": 0,
-    "Ranged": 0,
-    "Runecrafting": 60,
-    "Woodcutting": 6
-   },
-   "data": "2026-11-29 01:24:49",
-   "seg": 1413,
-   "seg_skill": {
-    "Agility": 592,
-    "Cooking": 592,
-    "Fishing": 1413,
-    "Woodcutting": 592
-   }
   },
   "F099DDD7472621641F3F45ACB6B20B75": {
    "nome": "tester",
@@ -943,5 +922,5 @@
   }
  },
  "ref": "2026-11-29T21:00:26Z",
- "atualizado": "2026-11-29T21:00:32Z"
+ "atualizado": "2026-11-30T03:00:29Z"
 }
