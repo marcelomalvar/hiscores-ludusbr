@@ -427,22 +427,35 @@
     "Woodcutting": 2233
    },
    "xp": {
-    "Agility": 5666,
-    "Artisan": 9418,
-    "Attack": 41763,
-    "Construction": 506,
-    "Cooking": 1554,
-    "Farming": 3692,
-    "Fishing": 1522,
-    "Magic": 17541,
-    "Mining": 31126,
-    "Ranged": 4406,
-    "Runecrafting": 4485,
-    "Woodcutting": 2233
+    "Agility": 30252,
+    "Artisan": 1014973,
+    "Attack": 354436,
+    "Construction": 16874,
+    "Cooking": 112547,
+    "Farming": 1001382,
+    "Fishing": 7951,
+    "Magic": 254151,
+    "Mining": 107933,
+    "Ranged": 17153,
+    "Runecrafting": 62377,
+    "Woodcutting": 61493
    },
-   "data": "2026-11-15 23:00:57",
-   "seg": 0,
-   "seg_skill": {}
+   "data": "2026-12-03 22:13:48",
+   "seg": 908,
+   "seg_skill": {
+    "Agility": 908,
+    "Artisan": 908,
+    "Attack": 908,
+    "Construction": 908,
+    "Cooking": 908,
+    "Farming": 908,
+    "Fishing": 908,
+    "Magic": 908,
+    "Mining": 908,
+    "Ranged": 908,
+    "Runecrafting": 908,
+    "Woodcutting": 908
+   }
   },
   "6DB74FA546071DA417AB488DB9AE216D": {
    "nome": "G0lira",
@@ -921,6 +934,6 @@
    "seg_skill": {}
   }
  },
- "ref": "2026-12-03T21:58:40Z",
- "atualizado": "2026-12-03T22:00:39Z"
+ "ref": "2026-12-03T22:13:48Z",
+ "atualizado": "2026-12-03T22:15:22Z"
 }
