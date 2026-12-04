@@ -427,32 +427,32 @@
     "Woodcutting": 2233
    },
    "xp": {
-    "Agility": 30462,
+    "Agility": 30487,
     "Artisan": 1018959,
-    "Attack": 371284,
+    "Attack": 371311,
     "Construction": 16874,
     "Cooking": 112547,
     "Farming": 1001382,
-    "Fishing": 22639,
+    "Fishing": 24987,
     "Magic": 255471,
     "Mining": 107933,
-    "Ranged": 17153,
+    "Ranged": 17163,
     "Runecrafting": 62377,
     "Woodcutting": 61493
    },
-   "data": "2026-12-03 23:58:48",
-   "seg": 7208,
+   "data": "2026-12-04 00:13:49",
+   "seg": 8109,
    "seg_skill": {
-    "Agility": 4508,
+    "Agility": 5409,
     "Artisan": 5408,
-    "Attack": 2708,
+    "Attack": 3609,
     "Construction": 908,
     "Cooking": 908,
     "Farming": 908,
-    "Fishing": 4508,
+    "Fishing": 5409,
     "Magic": 2708,
     "Mining": 908,
-    "Ranged": 908,
+    "Ranged": 1809,
     "Runecrafting": 908,
     "Woodcutting": 908
    }
@@ -934,6 +934,6 @@
    "seg_skill": {}
   }
  },
- "ref": "2026-12-03T23:58:48Z",
- "atualizado": "2026-12-04T00:00:29Z"
+ "ref": "2026-12-04T00:13:49Z",
+ "atualizado": "2026-12-04T00:15:20Z"
 }
