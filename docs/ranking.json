@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T00:13:49Z",
+ "atualizado": "2026-12-04T00:27:37Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -86,14 +86,14 @@
   {
    "guid": "39AB78344D23583DCF4E9E9C2F60E45A",
    "nome": "Ragnarok",
-   "data": "2026-12-04 00:13:49",
+   "data": "2026-12-04 00:27:37",
    "total_nivel": 784,
-   "total_xp": 3080984,
+   "total_xp": 3087695,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
      "nome": "Agility",
-     "xp": 30487,
+     "xp": 30592,
      "nivel": 47
     },
     {
@@ -105,7 +105,7 @@
     {
      "id": "4pefO9k1lUqfA6mvHNi1SA",
      "nome": "Attack",
-     "xp": 371311,
+     "xp": 376548,
      "nivel": 93
     },
     {
@@ -135,7 +135,7 @@
     {
      "id": "0hreSMRVXUihq9qjDO2CFA",
      "nome": "Magic",
-     "xp": 255471,
+     "xp": 256840,
      "nivel": 83
     },
     {
