@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T22:00:32Z",
+ "atualizado": "2026-12-04T22:10:32Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -86,14 +86,14 @@
   {
    "guid": "39AB78344D23583DCF4E9E9C2F60E45A",
    "nome": "Ragnarok",
-   "data": "2026-12-04 22:00:32",
+   "data": "2026-12-04 22:10:32",
    "total_nivel": 784,
-   "total_xp": 3091881,
+   "total_xp": 3096801,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
      "nome": "Agility",
-     "xp": 30617,
+     "xp": 30672,
      "nivel": 47
     },
     {
@@ -105,7 +105,7 @@
     {
      "id": "4pefO9k1lUqfA6mvHNi1SA",
      "nome": "Attack",
-     "xp": 376548,
+     "xp": 380893,
      "nivel": 93
     },
     {
@@ -117,13 +117,13 @@
     {
      "id": "Tn7t6DQyX0-Q0cM5K7B90A",
      "nome": "Cooking",
-     "xp": 112558,
+     "xp": 112943,
      "nivel": 64
     },
     {
      "id": "PyUi-0LU_riFY46AnnFiWg",
      "nome": "Farming",
-     "xp": 1005532,
+     "xp": 1005534,
      "nivel": 99
     },
     {
@@ -147,7 +147,7 @@
     {
      "id": "heq7u88Q2UuLXFqLGTVwQw",
      "nome": "Ranged",
-     "xp": 17163,
+     "xp": 17296,
      "nivel": 41
     },
     {
