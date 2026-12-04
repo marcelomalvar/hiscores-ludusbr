@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T23:25:33Z",
+ "atualizado": "2026-12-04T23:40:33Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -86,26 +86,26 @@
   {
    "guid": "39AB78344D23583DCF4E9E9C2F60E45A",
    "nome": "Ragnarok",
-   "data": "2026-12-04 23:25:33",
-   "total_nivel": 786,
-   "total_xp": 3155128,
+   "data": "2026-12-04 23:40:33",
+   "total_nivel": 787,
+   "total_xp": 3162495,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
      "nome": "Agility",
-     "xp": 31047,
+     "xp": 31102,
      "nivel": 47
     },
     {
      "id": "Wf3i7Ha-B06DH719j1vtBw",
      "nome": "Artisan",
-     "xp": 1018977,
+     "xp": 1019107,
      "nivel": 99
     },
     {
      "id": "4pefO9k1lUqfA6mvHNi1SA",
      "nome": "Attack",
-     "xp": 424037,
+     "xp": 427798,
      "nivel": 94
     },
     {
@@ -123,7 +123,7 @@
     {
      "id": "PyUi-0LU_riFY46AnnFiWg",
      "nome": "Farming",
-     "xp": 1017454,
+     "xp": 1017456,
      "nivel": 99
     },
     {
@@ -135,19 +135,19 @@
     {
      "id": "0hreSMRVXUihq9qjDO2CFA",
      "nome": "Magic",
-     "xp": 257693,
+     "xp": 260702,
      "nivel": 84
     },
     {
      "id": "jqX0Gh6QI0GFFPCDFK_CJQ",
      "nome": "Mining",
-     "xp": 108581,
+     "xp": 108591,
      "nivel": 63
     },
     {
      "id": "heq7u88Q2UuLXFqLGTVwQw",
      "nome": "Ranged",
-     "xp": 17305,
+     "xp": 17505,
      "nivel": 41
     },
     {
@@ -159,8 +159,8 @@
     {
      "id": "4zYUGF5u_0KbMLkWJmmBbQ",
      "nome": "Woodcutting",
-     "xp": 61893,
-     "nivel": 54
+     "xp": 62093,
+     "nivel": 55
     }
    ]
   },
