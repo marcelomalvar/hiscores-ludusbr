@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T00:00:33Z",
+ "atualizado": "2026-12-05T00:10:34Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -86,14 +86,14 @@
   {
    "guid": "39AB78344D23583DCF4E9E9C2F60E45A",
    "nome": "Ragnarok",
-   "data": "2026-12-05 00:00:33",
+   "data": "2026-12-05 00:10:34",
    "total_nivel": 787,
-   "total_xp": 3171219,
+   "total_xp": 3171310,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
      "nome": "Agility",
-     "xp": 31182,
+     "xp": 31232,
      "nivel": 47
     },
     {
@@ -111,7 +111,7 @@
     {
      "id": "waK-8EyQFQ2xEjCGYmuTRQ",
      "nome": "Construction",
-     "xp": 16924,
+     "xp": 16964,
      "nivel": 41
     },
     {
@@ -123,7 +123,7 @@
     {
      "id": "PyUi-0LU_riFY46AnnFiWg",
      "nome": "Farming",
-     "xp": 1020995,
+     "xp": 1020996,
      "nivel": 99
     },
     {
