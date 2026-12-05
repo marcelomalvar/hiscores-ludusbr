@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T00:40:26Z",
+ "atualizado": "2026-12-05T01:00:27Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -86,26 +86,26 @@
   {
    "guid": "39AB78344D23583DCF4E9E9C2F60E45A",
    "nome": "Ragnarok",
-   "data": "2026-12-05 00:40:26",
+   "data": "2026-12-05 01:00:27",
    "total_nivel": 788,
-   "total_xp": 3201661,
+   "total_xp": 3206166,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
      "nome": "Agility",
-     "xp": 31512,
+     "xp": 31637,
      "nivel": 47
     },
     {
      "id": "Wf3i7Ha-B06DH719j1vtBw",
      "nome": "Artisan",
-     "xp": 1019123,
+     "xp": 1019211,
      "nivel": 99
     },
     {
      "id": "4pefO9k1lUqfA6mvHNi1SA",
      "nome": "Attack",
-     "xp": 456170,
+     "xp": 457785,
      "nivel": 95
     },
     {
@@ -123,7 +123,7 @@
     {
      "id": "PyUi-0LU_riFY46AnnFiWg",
      "nome": "Farming",
-     "xp": 1023892,
+     "xp": 1024267,
      "nivel": 99
     },
     {
@@ -135,7 +135,7 @@
     {
      "id": "0hreSMRVXUihq9qjDO2CFA",
      "nome": "Magic",
-     "xp": 261571,
+     "xp": 263673,
      "nivel": 84
     },
     {
@@ -147,7 +147,7 @@
     {
      "id": "heq7u88Q2UuLXFqLGTVwQw",
      "nome": "Ranged",
-     "xp": 17505,
+     "xp": 17705,
      "nivel": 41
     },
     {
