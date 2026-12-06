@@ -935,8 +935,42 @@
    "data": "2026-10-17 17:32:45",
    "seg": 0,
    "seg_skill": {}
+  },
+  "932EEE1A47BA1B6197E5EA98736E2FC5": {
+   "nome": "Gamoro",
+   "base": {
+    "Agility": 12844,
+    "Artisan": 29695,
+    "Attack": 221574,
+    "Construction": 5170,
+    "Cooking": 19532,
+    "Farming": 7210,
+    "Fishing": 50,
+    "Magic": 63815,
+    "Mining": 34112,
+    "Ranged": 37190,
+    "Runecrafting": 6904,
+    "Woodcutting": 3037
+   },
+   "xp": {
+    "Agility": 12844,
+    "Artisan": 29695,
+    "Attack": 221574,
+    "Construction": 5170,
+    "Cooking": 19532,
+    "Farming": 7210,
+    "Fishing": 50,
+    "Magic": 63815,
+    "Mining": 34112,
+    "Ranged": 37190,
+    "Runecrafting": 6904,
+    "Woodcutting": 3037
+   },
+   "data": "2026-12-06 01:44:47",
+   "seg": 0,
+   "seg_skill": {}
   }
  },
- "ref": "2026-12-06T01:20:35Z",
- "atualizado": "2026-12-06T01:30:23Z"
+ "ref": "2026-12-06T01:44:47Z",
+ "atualizado": "2026-12-06T01:45:19Z"
 }
