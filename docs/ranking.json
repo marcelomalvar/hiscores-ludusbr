@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T01:44:47Z",
+ "atualizado": "2026-12-06T01:59:54Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -653,14 +653,14 @@
   {
    "guid": "932EEE1A47BA1B6197E5EA98736E2FC5",
    "nome": "Gamoro",
-   "data": "2026-12-06 01:44:47",
+   "data": "2026-12-06 01:59:54",
    "total_nivel": 476,
-   "total_xp": 441133,
+   "total_xp": 441448,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
      "nome": "Agility",
-     "xp": 12844,
+     "xp": 12869,
      "nivel": 38
     },
     {
@@ -672,7 +672,7 @@
     {
      "id": "4pefO9k1lUqfA6mvHNi1SA",
      "nome": "Attack",
-     "xp": 221574,
+     "xp": 221709,
      "nivel": 79
     },
     {
@@ -714,7 +714,7 @@
     {
      "id": "heq7u88Q2UuLXFqLGTVwQw",
      "nome": "Ranged",
-     "xp": 37190,
+     "xp": 37345,
      "nivel": 49
     },
     {
