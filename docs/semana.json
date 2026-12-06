@@ -223,7 +223,7 @@
     "Woodcutting": 22905
    },
    "xp": {
-    "Agility": 37825,
+    "Agility": 37925,
     "Artisan": 49417,
     "Attack": 25428,
     "Construction": 58647,
@@ -232,13 +232,16 @@
     "Fishing": 631,
     "Magic": 3059,
     "Mining": 75572,
-    "Ranged": 139514,
+    "Ranged": 139541,
     "Runecrafting": 13859,
     "Woodcutting": 22905
    },
-   "data": "2026-11-16 04:00:47",
-   "seg": 0,
-   "seg_skill": {}
+   "data": "2026-12-06 01:12:17",
+   "seg": 2700,
+   "seg_skill": {
+    "Agility": 2700,
+    "Ranged": 2700
+   }
   },
   "BB0E09D999F44969B3938FAB96CAB239": {
    "nome": "Chef Tetinha",
@@ -934,6 +937,6 @@
    "seg_skill": {}
   }
  },
- "ref": "2026-12-05T21:12:17Z",
- "atualizado": "2026-12-05T21:15:21Z"
+ "ref": "2026-12-06T01:12:17Z",
+ "atualizado": "2026-12-06T01:15:29Z"
 }

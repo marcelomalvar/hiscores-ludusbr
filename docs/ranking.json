@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T21:12:17Z",
+ "atualizado": "2026-12-06T01:12:17Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -572,14 +572,14 @@
   {
    "guid": "24DF97794DE25B81D61ECFA2F71D85B1",
    "nome": "Deff Botanicus",
-   "data": "2026-11-16 04:00:47",
+   "data": "2026-12-06 01:12:17",
    "total_nivel": 527,
-   "total_xp": 466805,
+   "total_xp": 466932,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
      "nome": "Agility",
-     "xp": 37825,
+     "xp": 37925,
      "nivel": 49
     },
     {
@@ -633,7 +633,7 @@
     {
      "id": "heq7u88Q2UuLXFqLGTVwQw",
      "nome": "Ranged",
-     "xp": 139514,
+     "xp": 139541,
      "nivel": 68
     },
     {
