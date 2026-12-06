@@ -223,7 +223,7 @@
     "Woodcutting": 22905
    },
    "xp": {
-    "Agility": 37925,
+    "Agility": 38025,
     "Artisan": 49417,
     "Attack": 25428,
     "Construction": 58647,
@@ -236,10 +236,10 @@
     "Runecrafting": 13859,
     "Woodcutting": 22905
    },
-   "data": "2026-12-06 01:12:17",
-   "seg": 2700,
+   "data": "2026-12-06 01:20:35",
+   "seg": 3198,
    "seg_skill": {
-    "Agility": 2700,
+    "Agility": 3198,
     "Ranged": 2700
    }
   },
@@ -937,6 +937,6 @@
    "seg_skill": {}
   }
  },
- "ref": "2026-12-06T01:12:17Z",
- "atualizado": "2026-12-06T01:15:29Z"
+ "ref": "2026-12-06T01:20:35Z",
+ "atualizado": "2026-12-06T01:30:23Z"
 }
