@@ -1,6 +1,6 @@
 {
- "inicio": "2026-11-30T03:00:00Z",
- "fim": "2026-12-07T03:00:00Z",
+ "inicio": "2026-12-07T03:00:00Z",
+ "fim": "2026-12-14T03:00:00Z",
  "jogadores": {
   "310C59C7425D648E42B6F783690445A3": {
    "nome": "HimuraS4",
@@ -33,6 +33,40 @@
     "Woodcutting": 33731
    },
    "data": "2026-11-15 23:00:57",
+   "seg": 0,
+   "seg_skill": {}
+  },
+  "39AB78344D23583DCF4E9E9C2F60E45A": {
+   "nome": "Ragnarok",
+   "base": {
+    "Agility": 31812,
+    "Artisan": 1020646,
+    "Attack": 457785,
+    "Construction": 16984,
+    "Cooking": 114093,
+    "Farming": 1030610,
+    "Fishing": 24987,
+    "Magic": 263673,
+    "Mining": 108875,
+    "Ranged": 17705,
+    "Runecrafting": 62377,
+    "Woodcutting": 64592
+   },
+   "xp": {
+    "Agility": 31812,
+    "Artisan": 1020646,
+    "Attack": 457785,
+    "Construction": 16984,
+    "Cooking": 114093,
+    "Farming": 1030610,
+    "Fishing": 24987,
+    "Magic": 263673,
+    "Mining": 108875,
+    "Ranged": 17705,
+    "Runecrafting": 62377,
+    "Woodcutting": 64592
+   },
+   "data": "2026-12-05 21:12:17",
    "seg": 0,
    "seg_skill": {}
   },
@@ -209,7 +243,7 @@
   "24DF97794DE25B81D61ECFA2F71D85B1": {
    "nome": "Deff Botanicus",
    "base": {
-    "Agility": 37825,
+    "Agility": 38025,
     "Artisan": 49417,
     "Attack": 25428,
     "Construction": 58647,
@@ -218,7 +252,7 @@
     "Fishing": 631,
     "Magic": 3059,
     "Mining": 75572,
-    "Ranged": 139514,
+    "Ranged": 139541,
     "Runecrafting": 13859,
     "Woodcutting": 22905
    },
@@ -237,11 +271,42 @@
     "Woodcutting": 22905
    },
    "data": "2026-12-06 01:20:35",
-   "seg": 3198,
-   "seg_skill": {
-    "Agility": 3198,
-    "Ranged": 2700
-   }
+   "seg": 0,
+   "seg_skill": {}
+  },
+  "932EEE1A47BA1B6197E5EA98736E2FC5": {
+   "nome": "Gamoro",
+   "base": {
+    "Agility": 12899,
+    "Artisan": 29695,
+    "Attack": 221891,
+    "Construction": 5170,
+    "Cooking": 19532,
+    "Farming": 7210,
+    "Fishing": 50,
+    "Magic": 63815,
+    "Mining": 34450,
+    "Ranged": 37345,
+    "Runecrafting": 6904,
+    "Woodcutting": 3037
+   },
+   "xp": {
+    "Agility": 12899,
+    "Artisan": 29695,
+    "Attack": 221891,
+    "Construction": 5170,
+    "Cooking": 19532,
+    "Farming": 7210,
+    "Fishing": 50,
+    "Magic": 63815,
+    "Mining": 34450,
+    "Ranged": 37345,
+    "Runecrafting": 6904,
+    "Woodcutting": 3037
+   },
+   "data": "2026-12-06 02:09:16",
+   "seg": 0,
+   "seg_skill": {}
   },
   "BB0E09D999F44969B3938FAB96CAB239": {
    "nome": "Chef Tetinha",
@@ -412,53 +477,6 @@
    "data": "2026-11-15 23:00:57",
    "seg": 0,
    "seg_skill": {}
-  },
-  "39AB78344D23583DCF4E9E9C2F60E45A": {
-   "nome": "Ragnarok",
-   "base": {
-    "Agility": 5666,
-    "Artisan": 9418,
-    "Attack": 41763,
-    "Construction": 506,
-    "Cooking": 1554,
-    "Farming": 3692,
-    "Fishing": 1522,
-    "Magic": 17541,
-    "Mining": 31126,
-    "Ranged": 4406,
-    "Runecrafting": 4485,
-    "Woodcutting": 2233
-   },
-   "xp": {
-    "Agility": 31812,
-    "Artisan": 1020646,
-    "Attack": 457785,
-    "Construction": 16984,
-    "Cooking": 114093,
-    "Farming": 1030610,
-    "Fishing": 24987,
-    "Magic": 263673,
-    "Mining": 108875,
-    "Ranged": 17705,
-    "Runecrafting": 62377,
-    "Woodcutting": 64592
-   },
-   "data": "2026-12-05 21:12:17",
-   "seg": 26462,
-   "seg_skill": {
-    "Agility": 23162,
-    "Artisan": 13792,
-    "Attack": 14631,
-    "Construction": 5111,
-    "Cooking": 7210,
-    "Farming": 14242,
-    "Fishing": 5409,
-    "Magic": 7439,
-    "Mining": 6011,
-    "Ranged": 5411,
-    "Runecrafting": 908,
-    "Woodcutting": 5109
-   }
   },
   "6DB74FA546071DA417AB488DB9AE216D": {
    "nome": "G0lira",
@@ -935,47 +953,8 @@
    "data": "2026-10-17 17:32:45",
    "seg": 0,
    "seg_skill": {}
-  },
-  "932EEE1A47BA1B6197E5EA98736E2FC5": {
-   "nome": "Gamoro",
-   "base": {
-    "Agility": 12844,
-    "Artisan": 29695,
-    "Attack": 221574,
-    "Construction": 5170,
-    "Cooking": 19532,
-    "Farming": 7210,
-    "Fishing": 50,
-    "Magic": 63815,
-    "Mining": 34112,
-    "Ranged": 37190,
-    "Runecrafting": 6904,
-    "Woodcutting": 3037
-   },
-   "xp": {
-    "Agility": 12899,
-    "Artisan": 29695,
-    "Attack": 221891,
-    "Construction": 5170,
-    "Cooking": 19532,
-    "Farming": 7210,
-    "Fishing": 50,
-    "Magic": 63815,
-    "Mining": 34450,
-    "Ranged": 37345,
-    "Runecrafting": 6904,
-    "Woodcutting": 3037
-   },
-   "data": "2026-12-06 02:09:16",
-   "seg": 1469,
-   "seg_skill": {
-    "Agility": 1469,
-    "Attack": 1469,
-    "Ranged": 907,
-    "Mining": 562
-   }
   }
  },
  "ref": "2026-12-06T21:00:27Z",
- "atualizado": "2026-12-06T21:00:28Z"
+ "atualizado": "2026-12-07T03:00:28Z"
 }
