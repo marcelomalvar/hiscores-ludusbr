@@ -955,8 +955,44 @@
    "data": "2026-10-17 17:32:45",
    "seg": 0,
    "seg_skill": {}
+  },
+  "B4F86F854E3EE6487114F8AFE898DFCD": {
+   "nome": "teste",
+   "base": {
+    "Agility": 0,
+    "Artisan": 0,
+    "Attack": 0,
+    "Construction": 0,
+    "Cooking": 0,
+    "Farming": 0,
+    "Fishing": 0,
+    "Magic": 0,
+    "Mining": 0,
+    "Prayer": 0,
+    "Ranged": 0,
+    "Runecrafting": 0,
+    "Woodcutting": 2
+   },
+   "xp": {
+    "Agility": 0,
+    "Artisan": 0,
+    "Attack": 0,
+    "Construction": 0,
+    "Cooking": 0,
+    "Farming": 0,
+    "Fishing": 0,
+    "Magic": 0,
+    "Mining": 0,
+    "Prayer": 0,
+    "Ranged": 0,
+    "Runecrafting": 0,
+    "Woodcutting": 2
+   },
+   "data": "2026-12-13 19:29:36",
+   "seg": 0,
+   "seg_skill": {}
   }
  },
- "ref": "2026-12-13T19:05:40Z",
- "atualizado": "2026-12-13T19:15:20Z"
+ "ref": "2026-12-13T19:29:36Z",
+ "atualizado": "2026-12-13T19:30:23Z"
 }
