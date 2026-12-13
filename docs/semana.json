@@ -84,7 +84,8 @@
     "Mining": 219054,
     "Ranged": 823897,
     "Runecrafting": 97921,
-    "Woodcutting": 73434
+    "Woodcutting": 73434,
+    "Prayer": 10
    },
    "xp": {
     "Agility": 100078,
@@ -96,11 +97,12 @@
     "Fishing": 56828,
     "Magic": 18112,
     "Mining": 219054,
+    "Prayer": 10,
     "Ranged": 823897,
     "Runecrafting": 97921,
     "Woodcutting": 73434
    },
-   "data": "2026-11-29 02:11:01",
+   "data": "2026-12-13 19:05:40",
    "seg": 0,
    "seg_skill": {}
   },
@@ -955,6 +957,6 @@
    "seg_skill": {}
   }
  },
- "ref": "2026-12-09T01:16:53Z",
- "atualizado": "2026-12-09T01:30:27Z"
+ "ref": "2026-12-13T19:05:40Z",
+ "atualizado": "2026-12-13T19:15:20Z"
 }

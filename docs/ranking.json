@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T01:16:53Z",
+ "atualizado": "2026-12-13T19:05:40Z",
  "mundo": "E55D094E4569A1CA0FE7259AD341F48B",
  "jogadores": [
   {
@@ -167,9 +167,9 @@
   {
    "guid": "97AA4FCF49572AAE63CFC3A861823B8E",
    "nome": "Malvar",
-   "data": "2026-11-29 02:11:01",
-   "total_nivel": 706,
-   "total_xp": 1807840,
+   "data": "2026-12-13 19:05:40",
+   "total_nivel": 707,
+   "total_xp": 1807850,
    "skills": [
     {
      "id": "pJggvotwOkuoc98igUn7xA",
@@ -224,6 +224,12 @@
      "nome": "Mining",
      "xp": 219054,
      "nivel": 79
+    },
+    {
+     "id": "LqdyWk9P0KljrICeFEDuZQ",
+     "nome": "Prayer",
+     "xp": 10,
+     "nivel": 1
     },
     {
      "id": "heq7u88Q2UuLXFqLGTVwQw",
